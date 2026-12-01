@@ -1,13 +1,14 @@
 {
   "name": "researchlink",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "URL shortening service for scientific and academic resources",
+  "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/server.js"
   },
   "keywords": [],
-  "author": "",
+  "author": "Данііл Журавель]",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
